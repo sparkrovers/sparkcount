@@ -1,10 +1,12 @@
 # SparkCount — DIY Bidirectional Student Counter
 
 [![YouTube Build Video](https://img.shields.io/badge/YouTube-Watch%20Build%20Video-red?logo=youtube)](https://youtu.be/1cEaBAX2Uc8?si=DZPf7gIIOTk-XMAz)
+[![MakerWorld 3D Files](https://img.shields.io/badge/MakerWorld-3D%20Enclosure%20Files-00AE42)](https://makerworld.com/en/models/3773578-arduino-nano-shield-with-ir-sensors-and-oled#profileId-4345785)
 
 A privacy-friendly, camera-free bidirectional people/student doorway counter built by **Spark Rovers** using an **Arduino Nano**, a **Nano I/O Expansion Shield**, two **IR obstacle sensors**, a **0.96" I2C OLED display**, a **passive buzzer**, and a **single push button**.
 
 - **Build & Demo Video:** [Student Counter | DIY Automated Student Counter (YouTube)](https://youtu.be/1cEaBAX2Uc8?si=DZPf7gIIOTk-XMAz)
+- **3D Printed Enclosure Files (MakerWorld):** [Arduino Nano Shield with IR Sensors and OLED](https://makerworld.com/en/models/3773578-arduino-nano-shield-with-ir-sensors-and-oled#profileId-4345785)
 - **Step-by-Step Build Manual:** [`DIY Bidirectional Student Counter - Step-by-StepManual.pdf`](./DIY%20Bidirectional%20Student%20Counter%20-%20Step-by-StepManual.pdf)
 - **Circuit Diagram & Pinout Guide:** [`DIY Bidirectional Student Counter - Circuit Diagram.pdf`](./DIY%20Bidirectional%20Student%20Counter%20-%20Circuit%20Diagram.pdf)
 - **Arduino Sketch:** [`sparkcount/sparkcount.ino`](./sparkcount/sparkcount.ino)
