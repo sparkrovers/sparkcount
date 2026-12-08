@@ -1,0 +1,15 @@
+# Local-only source/context files
+AGENT.md
+code.txt
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Arduino build artifacts
+build/
+*.hex
+*.elf
